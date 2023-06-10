@@ -14,7 +14,7 @@ Welcome to the plataforma-streaming wiki!
 
 > **Plataforma:** Representa una plataforma de transmisión de series. Tiene un nombre, un sitio web, una lista de series, una lista de planes y precios, y una lista de categorías. Además, tiene métodos para mostrar el listado de categorías, mostrar el listado de series, mostrar el detalle de la plataforma, y crear una serie, una categoría y un plan.
 
-> P**lanPrecio:** Representa un plan de precios de una plataforma. Tiene un nombre y un precio.
+> **PlanPrecio:** Representa un plan de precios de una plataforma. Tiene un nombre y un precio.
 
 > **Gestor:** Representa un gestor que administra las plataformas. Tiene una lista de plataformas. Además, tiene métodos para mostrar el listado de plataformas y crear una plataforma.
 
